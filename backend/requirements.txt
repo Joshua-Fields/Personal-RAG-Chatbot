@@ -1,0 +1,22 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+pydantic==2.8.2
+pydantic-settings==2.4.0
+python-dotenv==1.0.1
+orjson==3.10.7
+
+# RAG stack (pure-Python, Windows-friendly)
+langchain==0.2.11
+langchain-community==0.2.10
+langchain-text-splitters==0.2.2
+tiktoken==0.7.0
+pypdf==4.3.1
+docx2txt==0.9
+edge-tts==6.1.12
+
+# Reranker (CPU)
+sentence-transformers==2.7.0
+torch==2.7.1 ; platform_system != "Darwin"  # quiet on Windows
+
+# Voice
